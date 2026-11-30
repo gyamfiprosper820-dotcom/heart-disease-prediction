@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heart Disease Predictor | Model Testing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <span class="tag">MACHINE LEARNING PROJECT</span>
+      <h1>Heart Disease Predictor</h1>
+      <p>Test the K-Nearest Neighbours model using patient health information.</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="card">
+
+      <div class="section-heading">
+        <span class="subtitle">MODEL TESTING</span>
+        <h2>Patient Information</h2>
+        <p>Enter the patient's details below to generate a model prediction.</p>
+      </div>
+
+      <div id="model-status" class="model-status">
+        Loading classification model...
+      </div>
+
+      <div class="form-grid">
+
+        <label for="age">
+          Age
+          <span class="unit">Years</span>
+          <input type="number" id="age" step="1" placeholder="e.g. 55">
+        </label>
+
+        <label for="sex">
+          Sex
+          <span class="unit">Select gender</span>
+          <select id="sex">
+            <option value="">Select</option>
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+          </select>
+        </label>
+
+        <label for="blood_pressure">
+          Blood Pressure
+          <span class="unit">mmHg</span>
+          <input type="number" id="blood_pressure" step="1" placeholder="e.g. 130">
+        </label>
+
+        <label for="cholesterol">
+          Cholesterol
+          <span class="unit">mg/dL</span>
+          <input type="number" id="cholesterol" step="1" placeholder="e.g. 220">
+        </label>
+
+        <label for="bmi">
+          Body Mass Index (BMI)
+          <span class="unit">BMI value</span>
+          <input type="number" id="bmi" step="0.1" placeholder="e.g. 29.0">
+        </label>
+
+        <label for="smoker">
+          Smoking Status
+          <span class="unit">Does the patient smoke?</span>
+          <select id="smoker">
+            <option value="">Select</option>
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+          </select>
+        </label>
+
+        <label for="diabetes">
+          Diabetes
+          <span class="unit">Does the patient have diabetes?</span>
+          <select id="diabetes">
+            <option value="">Select</option>
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+          </select>
+        </label>
+
+        <label for="physical_activity">
+          Physical Activity
+          <span class="unit">Activity level (0 to 4)</span>
+          <input type="number" id="physical_activity"
+            min="0" max="4" step="1" placeholder="e.g. 2">
+        </label>
+
+        <label for="family_history">
+          Family History
+          <span class="unit">History of heart disease</span>
+          <select id="family_history">
+            <option value="">Select</option>
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+          </select>
+        </label>
+
+        <label for="stress_level">
+          Stress Level
+          <span class="unit">Stress level (1 to 9)</span>
+          <input type="number" id="stress_level"
+            min="1" max="9" step="1" placeholder="e.g. 5">
+        </label>
+
+      </div>
+
+      <div class="actions">
+        <button id="predict-btn" disabled>Predict Result</button>
+        <button id="clear-btn" class="secondary">Clear</button>
+      </div>
+
+      <div id="result" class="result hidden" aria-live="polite"></div>
+
+      <div class="disclaimer">
+        <strong>Educational Notice</strong>
+        <p>
+          This application is designed for classroom learning and
+          demonstration purposes only. It uses a machine learning
+          model trained on synthetic data and must not be used for
+          medical diagnosis or treatment decisions.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="info-section">
+      <h3>About This Test</h3>
+      <p>
+        This application uses the K-Nearest Neighbours (KNN)
+        algorithm to analyse patient information and classify
+        the input into one of two categories.
+      </p>
+
+      <div class="prediction-types">
+        <span>Heart Disease Likely</span>
+        <span>No Heart Disease Likely</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Heart Disease Prediction Project</p>
+    <p>Machine Learning Model Testing</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
