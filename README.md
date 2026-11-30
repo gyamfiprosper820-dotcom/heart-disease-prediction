@@ -41,4 +41,4 @@ Serve the folder with a local server (for example VS Code Live Server, or `pytho
 
 ## Author
 
-YOUR NAME
+PROSPER GYAMFI LACANIBE
